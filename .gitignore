@@ -10,8 +10,22 @@ __pycache__/
 .DS_Store
 *.part
 
-# Not for publication: internal working note, the unpublished article draft,
-# and an older draft copy the Claude app saved into this folder.
+# Not for publication: internal working note and the unpublished article draft.
 HANDOFF.md
 article/
-Claude outputs/
+
+# --- Never commit: secrets, working notes, drafts, private folders ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+.streamlit/secrets.toml
+HANDOFF*.md
+*handoff*
+social/
+writing/
+drafts/
+_local/
+outreach/
